@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-training",
+  "version": "1.0.0",
+  "description": "A training codebase for learning Claude Code — contains intentional bugs to find and fix.",
+  "main": "src/order.js",
+  "scripts": {
+    "test": "node tests/verify.js"
+  },
+  "keywords": ["training", "claude-code"],
+  "author": "Your Company",
+  "license": "MIT"
+}
